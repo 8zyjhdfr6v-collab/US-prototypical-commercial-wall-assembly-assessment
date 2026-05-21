@@ -1,0 +1,46 @@
+# --- Generated figure output ---
+Figs/
+figures/
+
+# --- Large intermediate / pipeline data ---
+EPD_Output/
+EPD_Output_old/
+ProcessedEPDs/
+
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Pipeline / exploratory notebooks (not part of this release) ---
+FINAL_Step1_PullEPDsFromEC3.ipynb
+FINAL_Step2_InterpretEPDsFromEC3.ipynb
+FINAL_Step3_RunPLCA.ipynb
+OLD_Step3_RunPLCA.ipynb
+pLCA_generalv5_MTedits.ipynb
+Graphs.ipynb
+
+# --- Pipeline support files ---
+funcs_kde.py
+funcs_log_tools.py
+funcs_unit_conversion.py
+funcs_concrete_emissions.py
+WallAssemblyPLCA/
+eccs.xlsx
+eccs2file.json
+pLCA.xlsx
+masterformat_ec3_map.json
+Metric_Coefficients.xlsx
+WWR_Wall_Capture_v1.csv
+WWR_parametric.csv
+WWR_parametric_v2.csv
+Impacts_in_EPDs.csv
+flowchart_modern.png
